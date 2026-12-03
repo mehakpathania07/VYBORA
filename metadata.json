@@ -1,0 +1,6 @@
+{
+  "name": "VYBORA",
+  "description": "VYBORA — Modern community marketplace to discover, buy, sell, and offer local products and services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
