@@ -478,7 +478,7 @@ export const CATALOG_LISTINGS: Listing[] = [
     area: 'Koregaon Park',
     price: 1200,
     priceUnit: '/session',
-    imageUrl: '/src/assets/images/math_tutoring_desk_1796145797029.jpg',
+    imageUrl: getImageUrl('math_tutoring_desk_1796145797029.jpg'),
     featured: false,
     createdAt: '2026-11-30',
     seller: {
