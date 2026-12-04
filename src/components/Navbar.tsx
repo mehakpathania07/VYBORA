@@ -60,11 +60,11 @@ export function Navbar() {
     <header
       className={`sticky top-0 z-40 transition-all duration-300 ${
         scrolled
-          ? 'border-b border-[#17152F]/10 bg-[#F8F5FF]/90 shadow-[0_10px_32px_rgba(23,21,47,0.07)] backdrop-blur-xl'
-          : 'border-b border-[#17152F]/6 bg-[#F8F5FF]/75 backdrop-blur-md'
+          ? 'border-b border-#17152F/10 bg-#F8F5FF/90 shadow-[0_10px_32px_rgba(23,21,47,0.07)] backdrop-blur-xl'
+          : 'border-b border-#17152F/6 bg-#F8F5FF/75 backdrop-blur-md'
       }`}
     >
-      <div className="mx-auto flex h-16 max-w-[1320px] items-center justify-between gap-6 px-4 sm:h-[74px] sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-1320px items-center justify-between gap-6 px-4 sm:h-74px sm:px-6 lg:px-8">
         {/* Zone 1: Brand Wordmark */}
         <a
           href="/"
@@ -72,9 +72,9 @@ export function Navbar() {
             e.preventDefault();
             go('/');
           }}
-          className="font-display inline-flex shrink-0 items-center gap-2.5 whitespace-nowrap text-2xl font-bold tracking-[-0.04em] text-[#17152F]"
+          className="font-display inline-flex shrink-0 items-center gap-2.5 whitespace-nowrap text-2xl font-bold tracking-[-0.04em] text-#17152F"
         >
-          <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-[#17152F] to-[#2F2863] text-sm font-bold text-[#A78BFA] shadow-sm">
+          <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-linear-to-br from-#17152F to-#2F2863 text-sm font-bold text-#A78BFAshadow-sm">
             V
           </span>
           <span>VYBORA</span>
@@ -97,7 +97,7 @@ export function Navbar() {
             {route.page === 'explore' && (
               <motion.span
                 layoutId="nav-underline"
-                className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-gradient-to-r from-[#A78BFA] to-[#FF6B8A]"
+                className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-linear-to-r from-lavender to-coral"
               />
             )}
           </a>
@@ -116,7 +116,7 @@ export function Navbar() {
             {(route.page === 'categories' || route.page === 'category') && (
               <motion.span
                 layoutId="nav-underline"
-                className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-gradient-to-r from-[#A78BFA] to-[#FF6B8A]"
+                className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-linear-to-r from-lavender to-coral"
               />
             )}
           </a>
@@ -139,7 +139,7 @@ export function Navbar() {
               route.page === 'city-category') && (
               <motion.span
                 layoutId="nav-underline"
-                className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-gradient-to-r from-[#A78BFA] to-[#FF6B8A]"
+                className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-linear-to-r from-lavender to-coral"
               />
             )}
           </a>
@@ -345,7 +345,7 @@ export function Navbar() {
                   key={item.path}
                   type="button"
                   onClick={() => go(item.path)}
-                  className="flex min-h-[44px] items-center justify-between rounded-xl px-3 text-left text-base font-semibold text-[#211D38] transition-colors hover:bg-white"
+                  className="flex min-h-44px items-center justify-between rounded-xl px-3 text-left text-base font-semibold text-[#211D38] transition-colors hover:bg-white"
                 >
                   <span>{item.label}</span>
                 </button>
@@ -354,9 +354,9 @@ export function Navbar() {
               <button
                 type="button"
                 onClick={() => go('/post-ad')}
-                className="mt-3 flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#17152F] px-5 text-sm font-bold text-[#F8F5FF] ring-1 ring-[#A78BFA]/40"
+                className="mt-3 flex min-h-48px w-full items-center justify-center gap-2 rounded-xl bg-[#17152F] px-5 text-sm font-bold text-soft-white ring-1 ring-lavender/40"
               >
-                <Plus className="h-4 w-4 text-[#A78BFA]" />
+                <Plus className="h-4 w-4 text-lavender" />
                 <span>Post an Ad</span>
               </button>
             </div>

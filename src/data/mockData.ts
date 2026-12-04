@@ -1,5 +1,12 @@
 import type { Category, CountryNode, Listing } from '../types/marketplace';
+const imageAssets = import.meta.glob('../assets/images/*', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+}) as Record<string, string>;
 
+const getImageUrl = (filename: string): string =>
+  imageAssets[`../assets/images/${filename}`] ?? '';
 export const CATEGORIES: Category[] = [
   {
     id: 1,
@@ -321,7 +328,8 @@ export const CATALOG_LISTINGS: Listing[] = [
     citySlug: 'bengaluru',
     area: 'Indiranagar',
     price: 74500,
-    imageUrl: '/src/assets/images/macbook_air_studio_1796145793267.jpg',
+   imageUrl: getImageUrl('macbook_air_studio_1796145793267.jpg'),
+
     featured: true,
     createdAt: '2026-11-28',
     seller: {
@@ -350,7 +358,8 @@ export const CATALOG_LISTINGS: Listing[] = [
     citySlug: 'bengaluru',
     area: 'Koramangala',
     price: 178000,
-    imageUrl: '/src/assets/images/royal_enfield_classic_1796145794494.jpg',
+    imageUrl: getImageUrl('royal_enfield_classic_1796145794494.jpg'),
+
     featured: true,
     createdAt: '2026-11-27',
     seller: {
@@ -379,7 +388,8 @@ export const CATALOG_LISTINGS: Listing[] = [
     citySlug: 'mumbai',
     area: 'Bandra West',
     price: 26500,
-    imageUrl: '/src/assets/images/teak_study_desk_1796145794495.jpg',
+    imageUrl: getImageUrl('teak_study_desk_1796145794495.jpg'),
+
     featured: false,
     createdAt: '2026-11-26',
     seller: {
@@ -408,7 +418,7 @@ export const CATALOG_LISTINGS: Listing[] = [
     citySlug: 'new-delhi',
     area: 'Hauz Khas',
     price: 58900,
-    imageUrl: '/src/assets/images/dslr_camera_kit_1796145795256.jpg',
+    imageUrl: getImageUrl('dslr_camera_kit_1796145795256.jpg'),
     featured: false,
     createdAt: '2026-11-25',
     seller: {
@@ -438,7 +448,7 @@ export const CATALOG_LISTINGS: Listing[] = [
     area: 'Indiranagar',
     price: 48000,
     priceUnit: '/month',
-    imageUrl: '/src/assets/images/indiranagar_apartment_1796145796223.jpg',
+    imageUrl: getImageUrl('indiranagar_apartment_1796145796223.jpg'),
     featured: true,
     createdAt: '2026-11-29',
     seller: {
@@ -650,21 +660,21 @@ export const CATALOG_LISTINGS: Listing[] = [
   },
 ];
 
-export const STUDIO_IMAGE_PRESETS = [
+  export const STUDIO_IMAGE_PRESETS = [
   {
     label: 'Laptop Studio',
-    url: '/src/assets/images/macbook_air_studio_1796145793267.jpg',
+    url: getImageUrl('macbook_air_studio_1796145793267.jpg'),
   },
   {
     label: 'Teak Desk',
-    url: '/src/assets/images/teak_study_desk_1796145794495.jpg',
+    url: getImageUrl('teak_study_desk_1796145794495.jpg'),
   },
   {
     label: 'DSLR Camera',
-    url: '/src/assets/images/dslr_camera_kit_1796145795256.jpg',
+    url: getImageUrl('dslr_camera_kit_1796145795256.jpg'),
   },
   {
     label: 'Motorcycle',
-    url: '/src/assets/images/royal_enfield_classic_1796145794494.jpg',
+    url: getImageUrl('royal_enfield_classic_1796145794494.jpg'),
   },
 ];

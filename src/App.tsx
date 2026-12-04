@@ -32,7 +32,7 @@ function AppShell() {
           : 'login';
 
     return (
-      <div className="relative min-h-screen bg-[#17152F] text-[#F8F5FF]">
+      <div className="relative min-h-screen bg-#17152F text-#F8F5FF">
         <MouseAuraAndCursor darkMode />
         <AuthScreen key={authMode} initialMode={authMode} />
         <ToastContainer />
@@ -85,7 +85,7 @@ function AppShell() {
   };
 
   return (
-    <div className="relative flex min-h-screen flex-col bg-[#F8F5FF] text-[#211D38]">
+    <div className="relative flex min-h-screen flex-col bg-#F8F5FF text-#211D38">
       <MouseAuraAndCursor darkMode={false} />
       <Navbar />
       <AnimatePresence mode="wait">
